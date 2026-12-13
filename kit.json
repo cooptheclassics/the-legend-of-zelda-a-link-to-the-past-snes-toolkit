@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "zelda-alttp-snes-toolkit",
+  "name": "Zelda ALttP Co-op Kit",
+  "system": "SNES",
+  "edition": "USA v1.0",
+  "mode": "2-4 players explore Hyrule together with shared dungeon progress and item tracking",
+  "requirements": "The Legend of Zelda: A Link to the Past USA v1.0 ROM, SNES emulator or recontracted PC port, Node 24.10+",
+  "players": [2, 3, 4],
+  "repository": "cooptheclassics/the-legend-of-zelda-a-link-to-the-past-snes-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
